@@ -1,0 +1,45 @@
+{
+  "tasks": {
+    "Task_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_State_-1_99_255_190_159_142_234_23_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 13,
+          "rollout_id": "24_e6",
+          "accel_scores": [
+            0.201544,
+            0.107216,
+            0.16222,
+            0.116184,
+            0.212006,
+            0.158727,
+            0.125604,
+            0.130024,
+            0.144723,
+            0.130756,
+            0.122905,
+            0.135445,
+            0.159926
+          ],
+          "mean_accel": 0.146714,
+          "straightness_scores": [
+            0.091194,
+            0.082713,
+            0.138563,
+            0.130603,
+            0.109062,
+            0.057755,
+            0.015974,
+            0.040688,
+            0.018396,
+            0.16133,
+            0.099921,
+            0.087214,
+            0.055751
+          ],
+          "mean_straightness": 0.083782
+        }
+      ]
+    }
+  }
+}

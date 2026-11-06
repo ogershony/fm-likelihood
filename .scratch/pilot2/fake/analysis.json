@@ -1,0 +1,2174 @@
+{
+ "full": {
+  "n": 2,
+  "n_fail": 1,
+  "n_success": 1,
+  "W": 8,
+  "tables": {
+   "window_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_worst": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": -1.0,
+     "ci": [
+      -1.0,
+      -1.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_max - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_worst": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_worst_ztask": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": -1.0,
+     "ci": [
+      -1.0,
+      -1.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_max - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_worst_ztask": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   }
+  },
+  "mode": "consistency",
+  "n_action_steps": 25,
+  "roc": {
+   "neg_logp": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_mean": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "accel_max": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "neg_cons_logp": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "cons_drop": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "per_chunk": {},
+  "alarm": {
+   "neg_logp": {
+    "window": {
+     "threshold": -585.535400390625,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": -585.535400390625,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "accel_mean": {
+    "window": {
+     "threshold": 3.4184999465942383,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 3.4184999465942383,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "accel_max": {
+    "window": {
+     "threshold": 5.620628356933594,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 5.620628356933594,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "neg_cons_logp": {
+    "window": {
+     "threshold": 2224.84423828125,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 2224.84423828125,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "cons_drop": {
+    "window": {
+     "threshold": 2616.178436279297,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 2616.178436279297,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   }
+  },
+  "spearman_neg_logp_vs_accel_mean_chunks": 0.36453201970443344,
+  "timing": {
+   "sample_s_median": 0.40045621399985976,
+   "lik_s_median": 1.048205050999968
+  }
+ },
+ "balanced": {
+  "n": 2,
+  "n_fail": 1,
+  "n_success": 1,
+  "W": 8,
+  "tables": {
+   "window_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_worst": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": -1.0,
+     "ci": [
+      -1.0,
+      -1.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_max - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_worst": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "window_worst_ztask": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_logp - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_mean - accel_max": {
+     "diff": -1.0,
+     "ci": [
+      -1.0,
+      -1.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "accel_max - cons_drop": {
+     "diff": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ],
+     "p_le_0": 0.0
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   },
+   "all_worst_ztask": {
+    "neg_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_cons_logp": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "cons_drop": {
+     "auroc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_mean - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - neg_cons_logp": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "accel_max - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    },
+    "neg_cons_logp - cons_drop": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.45
+    }
+   }
+  },
+  "mode": "consistency",
+  "n_action_steps": 25,
+  "roc": {
+   "neg_logp": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_mean": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "accel_max": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "neg_cons_logp": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "cons_drop": [
+    [
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  },
+  "per_chunk": {},
+  "alarm": {
+   "neg_logp": {
+    "window": {
+     "threshold": -585.535400390625,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": -585.535400390625,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "accel_mean": {
+    "window": {
+     "threshold": 3.4184999465942383,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 3.4184999465942383,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "accel_max": {
+    "window": {
+     "threshold": 5.620628356933594,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 5.620628356933594,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "neg_cons_logp": {
+    "window": {
+     "threshold": 2224.84423828125,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 2224.84423828125,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   },
+   "cons_drop": {
+    "window": {
+     "threshold": 2616.178436279297,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    },
+    "all": {
+     "threshold": 2616.178436279297,
+     "frac_failures_flagged": 0.0,
+     "median_first_alarm_step": null,
+     "median_steps_before_end": null
+    }
+   }
+  },
+  "spearman_neg_logp_vs_accel_mean_chunks": 0.36453201970443344,
+  "timing": {
+   "sample_s_median": 0.40045621399985976,
+   "lik_s_median": 1.048205050999968
+  }
+ }
+}

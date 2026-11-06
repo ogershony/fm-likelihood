@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+results/*
+!results/.gitkeep
+.venv/
+benchmarks/libero/.libero/
+benchmarks/libero/results/obs/
+benchmarks/libero/results/logs/
+benchmarks/libero/results*/obs/
+benchmarks/libero/results*/logs/

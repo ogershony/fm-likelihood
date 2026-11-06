@@ -1,0 +1,39 @@
+{
+  "tasks": {
+    "Task_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_State_-1_96_255_190_159_143_234_23_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 10,
+          "rollout_id": "118_e9",
+          "accel_scores": [
+            0.289962,
+            0.115712,
+            0.184092,
+            0.125808,
+            0.212329,
+            0.174319,
+            0.128708,
+            0.131951,
+            0.191221,
+            0.239926
+          ],
+          "mean_accel": 0.179403,
+          "straightness_scores": [
+            0.123713,
+            0.044228,
+            0.097452,
+            0.040429,
+            0.090686,
+            0.035261,
+            0.074135,
+            0.032127,
+            0.047505,
+            0.092947
+          ],
+          "mean_straightness": 0.067848
+        }
+      ]
+    }
+  }
+}

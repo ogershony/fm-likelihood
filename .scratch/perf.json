@@ -1,0 +1,66 @@
+{
+  "fwd_ms_B1": 25.38237019907683,
+  "fwd+4vjp_ms_B1": 134.55484219884966,
+  "fwd_ms_B16": 30.318914499366656,
+  "fwd+4vjp_ms_B16": 149.14870799984783,
+  "fwd_B1_gpu_kernel_ms": 10.164533599999906,
+  "fwd_B1_kernels": 2217.2,
+  "lik_K32P4_B1_ms": 11159.304417000385,
+  "lik_K32P4_B8_ms": 11716.564326998196,
+  "lik_K32P4_B16_ms": 12143.088427008479,
+  "lik_K32P4_B32_ms": 28875.805089002824,
+  "K32_P4": {
+    "ms_B1": 11151.757930012536,
+    "spearman_vs_ref": 0.9882354140281677,
+    "mean_abs_err_vs_ref": 8.368202209472656,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 29.25323486328125,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 166.43984985351562
+  },
+  "K16_P4": {
+    "ms_B1": 5624.845422004,
+    "spearman_vs_ref": 0.9882354140281677,
+    "mean_abs_err_vs_ref": 27.767606735229492,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 30.384613037109375,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 171.84295654296875
+  },
+  "K16_P1": {
+    "ms_B1": 2398.4890840074513,
+    "spearman_vs_ref": 0.9794119596481323,
+    "mean_abs_err_vs_ref": 29.097352981567383,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 31.827667236328125,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 167.8870849609375
+  },
+  "K8_P4": {
+    "ms_B1": 2868.668434995925,
+    "spearman_vs_ref": 0.9735296368598938,
+    "mean_abs_err_vs_ref": 93.17607116699219,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 33.4803466796875,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 188.15142822265625
+  },
+  "K8_P1": {
+    "ms_B1": 1240.0890960125253,
+    "spearman_vs_ref": 0.9764707088470459,
+    "mean_abs_err_vs_ref": 88.56693267822266,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 34.930511474609375,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 183.08843994140625
+  },
+  "K4_P1": {
+    "ms_B1": 669.6046099968953,
+    "spearman_vs_ref": 0.9705883264541626,
+    "mean_abs_err_vs_ref": 268.21307373046875,
+    "frac_noisy_below_clean_s0.02": 1.0,
+    "median_gap_s0.02": 39.00067138671875,
+    "frac_noisy_below_clean_s0.05": 1.0,
+    "median_gap_s0.05": 214.48492431640625
+  }
+}

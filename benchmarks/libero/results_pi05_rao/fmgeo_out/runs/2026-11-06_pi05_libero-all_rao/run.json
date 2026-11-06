@@ -1,0 +1,57 @@
+{
+  "run_id": "2026-11-06_pi05_libero-all_rao",
+  "created": "2026-11-06T19:22:36",
+  "git_sha": null,
+  "conda_env": null,
+  "stage": "eval",
+  "parent_run": null,
+  "model": {
+    "name": "pi05",
+    "checkpoint": "lerobot/pi05_libero_finetuned_v044"
+  },
+  "dataset": {
+    "name": "libero",
+    "task_group": "libero_all",
+    "task_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "run_slug": "libero_all"
+  },
+  "args": {
+    "sharded_by": "antioch sessions"
+  },
+  "stages": {
+    "eval": {
+      "at": "2026-11-06T19:50:07",
+      "args": {
+        "overall": {
+          "n_episodes": 2000,
+          "pc_success": 97.39999999999999,
+          "avg_sum_reward": 0.974,
+          "avg_max_reward": 0.974
+        },
+        "sharded": "antioch sA+sB"
+      }
+    },
+    "chunk_geometry": {
+      "at": "2026-11-06T19:50:13",
+      "args": {
+        "n_rollouts": 30,
+        "n_pooled_chunks": 0,
+        "n_pooled_actions": 0,
+        "run_rho_accel_vs_div": NaN,
+        "run_rho_accel_full_vs_div": NaN,
+        "run_rho_accel_vs_div_action": NaN
+      }
+    }
+  }
+}

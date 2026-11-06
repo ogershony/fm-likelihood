@@ -1,0 +1,19 @@
+schema_version: 6
+id: "fm-likelihood-16acb630f55b4a1db014b8c289d6b82e"
+name: "fm-likelihood"
+scenario_paths: []
+
+services:
+  sim:
+    build:
+      context: .
+      dockerfile: antioch/Dockerfile
+    resources:
+      gpu: rtx-pro-6000
+    # Code only. Data (results/obs, ~430 MB) goes up with `antioch service cp`; outputs come back the same way.
+    sync:
+      - source: src
+        target: /workspace/project/src
+      - source: benchmarks
+        target: /workspace/project/benchmarks
+        exclude: ["**/__pycache__/**", "**/results*/**", "**/.libero/**", "**/*.png"]

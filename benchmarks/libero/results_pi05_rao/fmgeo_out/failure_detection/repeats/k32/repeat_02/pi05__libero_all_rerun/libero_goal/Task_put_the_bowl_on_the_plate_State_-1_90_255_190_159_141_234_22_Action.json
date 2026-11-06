@@ -1,0 +1,33 @@
+{
+  "tasks": {
+    "Task_put_the_bowl_on_the_plate_State_-1_90_255_190_159_141_234_22_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 7,
+          "rollout_id": "169_e8",
+          "accel_scores": [
+            0.124257,
+            0.251708,
+            0.134127,
+            0.155581,
+            0.167444,
+            0.133196,
+            0.137884
+          ],
+          "mean_accel": 0.157742,
+          "straightness_scores": [
+            0.11617,
+            0.098823,
+            0.084596,
+            0.094266,
+            0.041413,
+            0.042925,
+            0.038423
+          ],
+          "mean_straightness": 0.073802
+        }
+      ]
+    }
+  }
+}

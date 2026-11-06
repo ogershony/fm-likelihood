@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fm_likelihood"
+version = "0.1.0"
+description = "Exact action log-likelihood for flow-matching robot policies."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "numpy"]
+
+[project.optional-dependencies]
+smolvla = ["lerobot[smolvla,dataset]"]
+dev = ["pytest", "matplotlib"]
+sim = ["lerobot[smolvla,libero]==0.6.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "benchmarks/tests"]

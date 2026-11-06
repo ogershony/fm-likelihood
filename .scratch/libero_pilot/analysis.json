@@ -1,0 +1,946 @@
+{
+ "full": {
+  "n": 2,
+  "n_fail": 1,
+  "n_success": 1,
+  "W": 6,
+  "tables": {
+   "window_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_worst": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_worst": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_worst_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_worst_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   }
+  },
+  "roc": {
+   "neg_logp": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_mean": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_max": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "per_chunk": {},
+  "alarm": {
+   "neg_logp": {
+    "window": {
+     "threshold": -719.5120849609375,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    },
+    "all": {
+     "threshold": -719.5120849609375,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    }
+   },
+   "accel_mean": {
+    "window": {
+     "threshold": 1.170285940170288,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 50.0,
+     "median_steps_before_end": 470.0
+    },
+    "all": {
+     "threshold": 1.170285940170288,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 50.0,
+     "median_steps_before_end": 470.0
+    }
+   },
+   "accel_max": {
+    "window": {
+     "threshold": 4.198005199432373,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    },
+    "all": {
+     "threshold": 4.198005199432373,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    }
+   }
+  },
+  "spearman_neg_logp_vs_accel_mean_chunks": 0.6176470588235294,
+  "timing": {
+   "sample_s_median": 0.39794414100015274,
+   "lik_s_median": 1.0394609260001744
+  }
+ },
+ "balanced": {
+  "n": 2,
+  "n_fail": 1,
+  "n_success": 1,
+  "W": 6,
+  "tables": {
+   "window_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_worst": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_mean": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_worst": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "window_worst_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_mean_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   },
+   "all_worst_ztask": {
+    "neg_logp": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_mean": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "accel_max": {
+     "auroc": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "neg_logp - accel_mean": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "neg_logp - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    },
+    "accel_mean - accel_max": {
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p_le_0": 0.44
+    }
+   }
+  },
+  "roc": {
+   "neg_logp": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_mean": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "accel_max": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0
+    ]
+   ]
+  },
+  "per_chunk": {},
+  "alarm": {
+   "neg_logp": {
+    "window": {
+     "threshold": -719.5120849609375,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    },
+    "all": {
+     "threshold": -719.5120849609375,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    }
+   },
+   "accel_mean": {
+    "window": {
+     "threshold": 1.170285940170288,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 50.0,
+     "median_steps_before_end": 470.0
+    },
+    "all": {
+     "threshold": 1.170285940170288,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 50.0,
+     "median_steps_before_end": 470.0
+    }
+   },
+   "accel_max": {
+    "window": {
+     "threshold": 4.198005199432373,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    },
+    "all": {
+     "threshold": 4.198005199432373,
+     "frac_failures_flagged": 1.0,
+     "median_first_alarm_step": 100.0,
+     "median_steps_before_end": 420.0
+    }
+   }
+  },
+  "spearman_neg_logp_vs_accel_mean_chunks": 0.6176470588235294,
+  "timing": {
+   "sample_s_median": 0.39794414100015274,
+   "lik_s_median": 1.0394609260001744
+  }
+ }
+}

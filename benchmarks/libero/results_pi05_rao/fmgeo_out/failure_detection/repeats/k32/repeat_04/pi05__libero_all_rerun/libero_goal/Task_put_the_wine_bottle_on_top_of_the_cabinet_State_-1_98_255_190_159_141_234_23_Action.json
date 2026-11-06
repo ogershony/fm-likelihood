@@ -1,0 +1,37 @@
+{
+  "tasks": {
+    "Task_put_the_wine_bottle_on_top_of_the_cabinet_State_-1_98_255_190_159_141_234_23_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 9,
+          "rollout_id": "61_e1",
+          "accel_scores": [
+            0.218602,
+            0.210979,
+            0.290456,
+            0.104223,
+            0.233485,
+            0.124848,
+            0.116837,
+            0.124206,
+            0.401447
+          ],
+          "mean_accel": 0.202787,
+          "straightness_scores": [
+            0.098313,
+            0.154015,
+            0.06775,
+            0.017642,
+            0.076256,
+            0.083403,
+            0.018542,
+            0.055747,
+            0.124911
+          ],
+          "mean_straightness": 0.077398
+        }
+      ]
+    }
+  }
+}

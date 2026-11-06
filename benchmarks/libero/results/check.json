@@ -1,0 +1,31 @@
+{
+ "max_abs_err_vs_predict_action_chunk": 0.0,
+ "logp": 746.272216796875,
+ "accel_mean": 0.9827868342399597,
+ "sample_s": 0.7714036940001279,
+ "lik_s": 0.999606938999932,
+ "batch_keys": [
+  "action",
+  "info",
+  "next.done",
+  "next.reward",
+  "next.truncated",
+  "observation.images.camera1",
+  "observation.images.camera2",
+  "observation.language.attention_mask",
+  "observation.language.tokens",
+  "observation.state",
+  "task"
+ ],
+ "task": "put both the alphabet soup and the tomato sauce in the basket",
+ "state": [
+  0.003521036822348833,
+  -0.2502332925796509,
+  -0.16513457894325256,
+  0.4893895983695984,
+  0.24151456356048584,
+  0.12577785551548004,
+  0.8330276608467102,
+  -0.8202357292175293
+ ]
+}

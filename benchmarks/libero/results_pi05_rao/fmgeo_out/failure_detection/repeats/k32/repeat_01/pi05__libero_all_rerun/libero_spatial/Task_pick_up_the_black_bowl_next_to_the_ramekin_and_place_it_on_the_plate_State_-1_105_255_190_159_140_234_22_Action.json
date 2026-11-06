@@ -1,0 +1,41 @@
+{
+  "tasks": {
+    "Task_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_State_-1_105_255_190_159_140_234_22_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 11,
+          "rollout_id": "8_e8",
+          "accel_scores": [
+            0.152531,
+            0.107917,
+            0.136024,
+            0.169504,
+            0.162467,
+            0.145124,
+            0.135747,
+            0.13219,
+            0.099594,
+            0.146768,
+            0.22156
+          ],
+          "mean_accel": 0.146311,
+          "straightness_scores": [
+            0.054994,
+            0.022887,
+            0.031362,
+            0.088987,
+            0.03811,
+            0.079649,
+            0.05125,
+            0.07788,
+            0.007547,
+            0.023669,
+            0.048048
+          ],
+          "mean_straightness": 0.047671
+        }
+      ]
+    }
+  }
+}

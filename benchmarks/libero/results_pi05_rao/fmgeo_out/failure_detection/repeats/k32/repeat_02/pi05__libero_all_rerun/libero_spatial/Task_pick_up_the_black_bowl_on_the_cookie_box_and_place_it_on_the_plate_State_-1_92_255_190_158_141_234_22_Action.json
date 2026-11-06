@@ -1,0 +1,37 @@
+{
+  "tasks": {
+    "Task_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_State_-1_92_255_190_158_141_234_22_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 9,
+          "rollout_id": "16_e3",
+          "accel_scores": [
+            0.199897,
+            0.146452,
+            0.151333,
+            0.153975,
+            0.210887,
+            0.201321,
+            0.15018,
+            0.176561,
+            0.54901
+          ],
+          "mean_accel": 0.215513,
+          "straightness_scores": [
+            0.13656,
+            0.111067,
+            0.076478,
+            0.014495,
+            0.034747,
+            0.074524,
+            0.088005,
+            0.070216,
+            0.095372
+          ],
+          "mean_straightness": 0.07794
+        }
+      ]
+    }
+  }
+}

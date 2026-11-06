@@ -1,0 +1,35 @@
+{
+  "tasks": {
+    "Task_put_the_bowl_on_top_of_the_cabinet_State_-1_75_255_190_158_141_234_22_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 8,
+          "rollout_id": "72_e4",
+          "accel_scores": [
+            0.248077,
+            0.115492,
+            0.354033,
+            0.158969,
+            0.111048,
+            0.110705,
+            0.118866,
+            0.18764
+          ],
+          "mean_accel": 0.175604,
+          "straightness_scores": [
+            0.07633,
+            0.123505,
+            0.089359,
+            0.13288,
+            0.018004,
+            0.010294,
+            0.099144,
+            0.068035
+          ],
+          "mean_straightness": 0.077194
+        }
+      ]
+    }
+  }
+}

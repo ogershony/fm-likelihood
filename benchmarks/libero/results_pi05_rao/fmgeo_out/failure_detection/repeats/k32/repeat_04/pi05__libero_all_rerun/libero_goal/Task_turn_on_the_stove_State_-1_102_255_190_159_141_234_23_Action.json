@@ -1,0 +1,33 @@
+{
+  "tasks": {
+    "Task_turn_on_the_stove_State_-1_102_255_190_159_141_234_23_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 7,
+          "rollout_id": "160_e3",
+          "accel_scores": [
+            0.181449,
+            0.133923,
+            0.216449,
+            0.135663,
+            0.545816,
+            0.208025,
+            0.110296
+          ],
+          "mean_accel": 0.218803,
+          "straightness_scores": [
+            0.085355,
+            0.069127,
+            0.053198,
+            0.03767,
+            0.084325,
+            0.070196,
+            0.122152
+          ],
+          "mean_straightness": 0.074575
+        }
+      ]
+    }
+  }
+}

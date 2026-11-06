@@ -1,0 +1,35 @@
+{
+  "tasks": {
+    "Task_put_the_cream_cheese_in_the_bowl_State_-1_93_255_190_159_141_234_23_Action": {
+      "episodes": [
+        {
+          "success": true,
+          "n_chunks": 8,
+          "rollout_id": "157_e5",
+          "accel_scores": [
+            0.167177,
+            0.121539,
+            0.135836,
+            0.090563,
+            0.157798,
+            0.187826,
+            0.172406,
+            0.12961
+          ],
+          "mean_accel": 0.145344,
+          "straightness_scores": [
+            0.050009,
+            0.059484,
+            0.042655,
+            0.034032,
+            0.007225,
+            0.020434,
+            0.082874,
+            0.064981
+          ],
+          "mean_straightness": 0.045212
+        }
+      ]
+    }
+  }
+}

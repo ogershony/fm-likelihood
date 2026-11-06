@@ -1,0 +1,113 @@
+[step0_stock_pipeline] running...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Reducing the number of VLM layers to 16 ...
+          1. FFmpeg is not properly installed in your environment. We support
+             versions 4, 5, 6, 7, and 8, and we attempt to load libtorchcodec
+             for each of those versions. Errors for versions not installed on
+             your system are expected; only the error for your installed FFmpeg
+             version is relevant. On Windows, ensure you've installed the
+             "full-shared" version which ships DLLs.
+          2. The PyTorch version (2.11.0+cu130) is not compatible with
+             this version of TorchCodec. Refer to the version compatibility
+             table:
+             https://github.com/pytorch/torchcodec?tab=readme-ov-file#installing-torchcodec.
+          3. Another runtime dependency; see exceptions below.
+        The following exceptions were raised as we tried to load libtorchcodec:
+[start of libtorchcodec loading traceback]
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.60: cannot open shared object file: No such file or directory
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /home/ogershony/fm-likelihood/.venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core8.so
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.59: cannot open shared object file: No such file or directory
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /home/ogershony/fm-likelihood/.venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core7.so
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.58: cannot open shared object file: No such file or directory
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /home/ogershony/fm-likelihood/.venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core6.so
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.57: cannot open shared object file: No such file or directory
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /home/ogershony/fm-likelihood/.venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core5.so
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1503, in load_library
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libavutil.so.56: cannot open shared object file: No such file or directory
+The above exception was the direct cause of the following exception:
+Traceback (most recent call last):
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torchcodec/_internally_replaced_utils.py", line 93, in load_torchcodec_shared_libraries
+    torch.ops.load_library(core_library_path)
+  File "/home/ogershony/fm-likelihood/.venv/lib64/python3.12/site-packages/torch/_ops.py", line 1505, in load_library
+    raise OSError(f"Could not load this library: {path}") from e
+OSError: Could not load this library: /home/ogershony/fm-likelihood/.venv/lib/python3.12/site-packages/torchcodec/libtorchcodec_core4.so
+[end of libtorchcodec loading traceback].
+'torchcodec' is installed but cannot be loaded (see the error above). Falling back to 'pyav' as a default decoder.
+[step0_stock_pipeline] PASS (26.7s)
+[step1_cache_vs_joint] running...
+[step1_cache_vs_joint] PASS (1.2s)
+[step2_round_trip] running...
+[step2_round_trip] PASS (53.5s)
+[step3_hutchinson_vs_exact] running...
+  t=0.1: exact=1970.604
+  t=0.5: exact=506.008
+  t=0.9: exact=314.809
+[step3_hutchinson_vs_exact] PASS (60.6s)
+[step4_step_convergence] running...
+  K=16: logp=518.55  (full padded chunk from t=0: 11761.3)
+  K=32: logp=490.14  (full padded chunk from t=0: 8531.9)
+  K=64: logp=481.54  (full padded chunk from t=0: 7295.1)
+  K=128: logp=479.05  (full padded chunk from t=0: 7023.6)
+[step4_step_convergence] PASS (222.6s)
+[step5_ordering] running...
+  sigma=0: median=401.8
+  sigma=0.05: median=236.8
+  sigma=0.1: median=-25.4
+  sigma=0.3: median=-847.3
+  sigma=1.0: median=-2406.9
+[step5_ordering] PASS (190.0s)
+[step6_samples_vs_data] running...
+[step6_samples_vs_data] PASS (17.6s)
+[step7_cost] running...
+  action_log_likelihood_B8_K32_P4: 9283 ms
+  denoising_acceleration_B8_K10: 1014 ms
+  sample_chunks_B8_K10: 1027 ms
+  sample_chunks_B1_K10: 334 ms
+  select_best_of_n_N1: 8812 ms
+  select_best_of_n_N4: 9232 ms
+  select_best_of_n_N8: 9959 ms
+[step7_cost] PASS (158.3s)
