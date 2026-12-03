@@ -95,12 +95,45 @@ for n_hi in (4, 16):
     md, pd = paired_perm_p(dd)
     print(f"  Paired N={n_hi:<2d} vs N=1 ({len(dd)} blocks): F->S={fs}, S->F={sf} (McNemar 1s p={pm1:.5f}, 2s p={pm2:.5f}) | dBin {md:+.1f}px (perm p={pd:.5f})")
 
-# 2. Grand Pooled All 141 Episodes
+# 2. Grand Pooled Published 141 Episodes
 bon_all = [r for r in rows if int(r["n_cand"]) >= 4]
 n1_all  = [r for r in rows if int(r["n_cand"]) == 1]
 a = sum(int(r["success"]) for r in bon_all); b = len(bon_all) - a
 c = sum(int(r["success"]) for r in n1_all);  d = len(n1_all) - c
 p1, p2 = fisher_exact(a, b, c, d)
-print(f"\n=== GRAND POOLED ALL {len(rows)} EPISODES ===")
+print(f"\n=== GRAND POOLED PUBLISHED {len(rows)} EPISODES ===")
 print(f"  All Best-of-N (N>=4): {a}/{len(bon_all)} ({100*a/len(bon_all):.1f}%) vs N=1: {c}/{len(n1_all)} ({100*c/len(n1_all):.1f}%)")
 print(f"  Exact Fisher: 1s p={p1:.5f} | 2s p={p2:.5f}")
+
+# 3. Updated Master Dataset Including Tranche 3 In-Dist LED Pilot (n = 152)
+CSV_152 = pathlib.Path(__file__).resolve().parent / "episodes_all_152.csv"
+if CSV_152.exists():
+    rows152 = list(csv.DictReader(CSV_152.open()))
+    t3 = [r for r in rows152 if r["tranche"] == "tranche3_led_pilot"]
+    print(f"\n=== TRANCHE 3 IN-DIST LED PILOT (n = {len(t3)}, v35-v42 clean) ===")
+    for arm in ("N=1", "N=4(logp)", "N=4(elbo)"):
+        sub = [r for r in t3 if r["arm"] == arm]
+        if not sub:
+            continue
+        ok = sum(int(r["success"]) for r in sub)
+        ds = [float(r["dist_to_bin_px"]) for r in sub if r["dist_to_bin_px"]]
+        print(f"  {arm:10s}: {ok:2d}/{len(sub):2d} ({100*ok/len(sub):5.1f}%) | mean dBin={sum(ds)/len(ds):5.1f}px")
+
+    indist = [r for r in rows152 if r["lighting_regime"] in ("in_dist_led", "in_dist_sun")]
+    bon_in = [r for r in indist if int(r["n_cand"]) >= 4]
+    n1_in  = [r for r in indist if int(r["n_cand"]) == 1]
+    ai = sum(int(r["success"]) for r in bon_in); bi = len(bon_in) - ai
+    ci = sum(int(r["success"]) for r in n1_in);  di = len(n1_in) - ci
+    pi1, pi2 = fisher_exact(ai, bi, ci, di)
+    print(f"\n=== ALL IN-DIST EPISODES (Tranche 1 + Tranche 3 pilot, n = {len(indist)}) ===")
+    print(f"  All Best-of-N (N>=4): {ai}/{len(bon_in)} ({100*ai/len(bon_in):.1f}%) vs N=1: {ci}/{len(n1_in)} ({100*ci/len(n1_in):.1f}%)")
+    print(f"  Exact Fisher: 1s p={pi1:.5f} | 2s p={pi2:.5f}")
+
+    bon_152 = [r for r in rows152 if int(r["n_cand"]) >= 4]
+    n1_152  = [r for r in rows152 if int(r["n_cand"]) == 1]
+    a2 = sum(int(r["success"]) for r in bon_152); b2 = len(bon_152) - a2
+    c2 = sum(int(r["success"]) for r in n1_152);  d2 = len(n1_152) - c2
+    p152_1, p152_2 = fisher_exact(a2, b2, c2, d2)
+    print(f"\n=== GRAND POOLED ALL {len(rows152)} VALID EPISODES ===")
+    print(f"  All Best-of-N (N>=4): {a2}/{len(bon_152)} ({100*a2/len(bon_152):.1f}%) vs N=1: {c2}/{len(n1_152)} ({100*c2/len(n1_152):.1f}%)")
+    print(f"  Exact Fisher: 1s p={p152_1:.5f} | 2s p={p152_2:.5f}")

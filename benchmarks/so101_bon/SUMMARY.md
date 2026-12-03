@@ -4,7 +4,8 @@
 
 We evaluate zero-retraining, zero-reward-model **Best-of-N** inference on a frozen **SmolVLA** flow-matching policy deployed on an **SO-101** 6-DOF robot arm across **141 real-robot episodes** spanning **5 non-cherry-picked tabletop cube positions (`P0–P4`)**.
 
-- **Full dataset (141 episodes, CSVs, configs, 110 MP4 rollout videos):** [`OG7407/so101_bon_real_robot_eval`](https://huggingface.co/datasets/OG7407/so101_bon_real_robot_eval)
+- **Full published baseline dataset (141 episodes, CSVs, configs, 110 MP4 rollout videos):** [`OG7407/so101_bon_real_robot_eval`](https://huggingface.co/datasets/OG7407/so101_bon_real_robot_eval)
+- **Latest Tranche 3 LED pilot & engineering observations (+11 clean episodes → 152 total):** [`OBSERVATIONS.md`](OBSERVATIONS.md) | [`episodes_tranche3_led_pilot_11.csv`](episodes_tranche3_led_pilot_11.csv) | [`episodes_all_152.csv`](episodes_all_152.csv)
 - **3-page plain-English PDF report:** [`findings_summary_3page.pdf`](findings_summary_3page.pdf)
 - **Exact p-value reproduction script (zero dependencies):** `python3 benchmarks/so101_bon/verify_stats.py`
 
@@ -71,7 +72,8 @@ python3 benchmarks/so101_bon/verify_stats.py
 
 ---
 
-## Scope & Future Steps
+## Scope, Latest Pilot Update & Future Steps
 
-- **Current scope:** All 141 episodes evaluate one frozen SmolVLA pick-and-place policy on the SO-101 arm across 5 table positions (`P0–P4`).
-- **Additional verifier comparisons & domain/lighting shifts:** An additional 92 head-to-head episodes (`v29–v34`, already included in the 141-episode pooled total and available on Hugging Face) tested `N=1` vs `N=4 FastSmolVLA logp` vs `N=4 cfm_elbo_temporal` under challenging late-afternoon oblique shadows, showing that strong visual shifts reduce overall success and favor single-frame `FastSmolVLA logp` over multi-frame temporal smoothing (cutting paired drop error by −31 to −33 px, *p = 0.002–0.006*). Systematically evaluating an automatic confidence-gated hybrid verifier and extending real-robot Best-of-N to additional tasks and policies are direct next steps.
+- **Latest LED verifier pilot (Tranche 3, *n* = 11 clean episodes, Dec 2):** Under evening overhead LED lighting (`v35`, `v38`, `v39`, `v41`, `v42`; 19 USB-cable-drop episodes excluded prior to cable reseating), `cfm_elbo_temporal` ELBO returned to its in-distribution regime (`−1.933`) and baseline `N=1` recovered to 42.9% (3/7), with `N=4(logp)` at 50.0% (1/2) and `N=4(elbo)` at 50.0% (1/2) — all 5/5 successes visually audited ([`figures/tranche3_pilot_success_audit.jpg`](figures/tranche3_pilot_success_audit.jpg)). Pooling all **152 valid episodes** yields **38.8% (38/98)** for Best-of-N (`N ≥ 4`) vs **22.2% (12/54)** for `N = 1` (exact Fisher 1-sided *p = 0.0274*, 2-sided *p = 0.0473*); pooling all **60 in-distribution episodes** yields **66.7% (24/36)** vs **29.2% (7/24)** (exact Fisher 1-sided *p = 0.0046*, 2-sided *p = 0.0078*). See [`OBSERVATIONS.md`](OBSERVATIONS.md) for the complete per-episode table, USB/safety fixes, and auto-reset closed-jaw diagnosis.
+- **Next runs queued:** Strictly block-paired **25 / 25 / 25 (75-episode)** in-distribution LED verifier head-to-head (`N=1` vs `N=4 FastSmolVLA logp` vs `N=4 cfm_elbo_temporal`) once 3/3 autonomous resets are verified, followed by an out-of-distribution **grey-bin** target generalization probe.
+- **Additional verifier comparisons & domain/lighting shifts:** An additional 92 head-to-head episodes (`v29–v34`, included in both the 141- and 152-episode pooled totals and available on Hugging Face) tested `N=1` vs `N=4 FastSmolVLA logp` vs `N=4 cfm_elbo_temporal` under challenging late-afternoon oblique shadows, showing that strong visual shifts reduce overall success and favor single-frame `FastSmolVLA logp` over multi-frame temporal smoothing (cutting paired drop error by −31 to −33 px, *p = 0.002–0.006*). Systematically evaluating an automatic confidence-gated hybrid verifier and extending real-robot Best-of-N to additional tasks and policies are direct next steps.
