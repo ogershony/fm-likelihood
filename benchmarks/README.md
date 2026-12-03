@@ -33,3 +33,7 @@ executed chunks at every chunk boundary, so chunks can be re-scored offline with
 Primary: AUROC of the episode score = mean over the first W chunks (W = shortest successful
 episode). Failed episodes run to the 520-step limit and have more chunks, so pooling over all chunks
 partly measures episode length; those rows are reported but flagged as confounded.
+
+## so101_bon/ — real-robot Best-of-N scaling on SO-101 (frozen SmolVLA)
+
+141 real-robot pick-and-place episodes across 5 tabletop positions (`P0–P4`, identical `τ = 1.0`, zero retraining, 100% visually audited). See [`so101_bon/SUMMARY.md`](so101_bon/SUMMARY.md) for tables, figures, and the 3-page PDF, run `python3 benchmarks/so101_bon/verify_stats.py` to reproduce every exact p-value, or download all rollout videos from [`OG7407/so101_bon_real_robot_eval`](https://huggingface.co/datasets/OG7407/so101_bon_real_robot_eval).
